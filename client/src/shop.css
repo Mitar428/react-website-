@@ -1,0 +1,865 @@
+.baner {
+    background-color: green;
+    width: 100%;
+    height: 700px;
+}
+
+.topnav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 60%;
+}
+
+.Logo img {
+    width: 100px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin: 2rem;
+}
+
+nav a {
+    color: green;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+h2 {
+    margin: 50px;
+    color: white;
+    font-size: 4rem;
+}
+
+h5 {
+    margin: 50px;
+    color: white;
+    font-size: 1rem;
+}
+
+.description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.description h5 {
+    color: white;
+}
+
+.buttons {
+    margin-left: 10%;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.shopnow {
+    background-color: whitesmoke;
+    color: green;
+    width: 100px;
+    height: 50px;
+}
+
+.Exploreplants {
+    background-color: green;
+    color: white;
+    width: 100px;
+    height: 50px;
+}
+
+.imagesgroup {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin-right: 50%;
+}
+
+.imagesgroup img {
+    width: 150px;
+    height: auto;
+}
+
+.imagesgroup1 img {
+    width: 200px;
+    height: auto;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-right: 30%;
+}
+
+.imagesgroup1 {
+    position: relative;
+    width: fit-content;
+    display: inline-block;
+    font-size: 10px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: 0.5s ease;
+    background-color: gainsboro;
+}
+
+.imagesgroup1:hover .overlay {
+    opacity: 1;
+}
+
+.text {
+    color: white;
+    font-size: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.text h2 {
+    font-size: 15px;
+}
+
+#greentext {
+    font-size: 20px;
+    color: green;
+}
+
+.textbutton {
+    width: 5rem;
+    height: 2rem;
+    background-color: whitesmoke;
+    color: black;
+    text-align: center;
+}
+
+.description2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Products img {
+    width: 200px;
+    margin: 1rem;
+}
+
+#greenButton {
+    background-color: green;
+    color: white;
+}
+
+#whitebutton {
+    color: black;
+    background-color: whitesmoke;
+}
+
+.description-products {
+    display: flex;
+    justify-content: space-around;
+}
+
+.buttonType {
+    display: flex;
+    justify-content: right;
+}
+
+#whitebutton {
+    width: 70px;
+    height: 20px;
+}
+
+#greenButton {
+    width: 70px;
+    height: 20px;
+}
+
+.border {
+    background-color: mintcream;
+    width: 90%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    padding: 5%;
+    box-sizing: border-box;
+}
+
+input {
+    width: 50%;
+    height: 20px;
+    text-align: left;
+    padding: 1%;
+}
+
+.colorful {
+    display: flex;
+    justify-content: space-between;
+    color: green;
+}
+
+.imagesgallery {
+    background-color: white;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.imagesgallery img {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+}
+
+.containerimages {
+    display: flex;
+    flex-direction: column;
+    background-color: azure;
+    justify-content: center;
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+}
+
+.photos img {
+    width: 300px;
+    height: 300px;
+    margin: 3rem;
+}
+
+.containerimages h3 {
+    color: green;
+    text-align: left;
+    font-size: 3rem;
+    margin-left: 2rem;
+}
+
+.border2 img {
+    width: 80%;
+    position: absolute;
+    height: 45%;
+    display: flex;
+    margin-left: 12%;
+}
+
+.borderdescribe2 {
+    position: relative;
+    text-align: left;
+    margin-left: 30%;
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.borderdescribe2 h2 {
+    color: brown;
+    font-size: 20px;
+    text-align: left;
+    margin-left: 10%;
+}
+
+.borderdescribe2 h4 {
+    color: brown;
+    font-size: 20px;
+    text-align: left;
+    margin-left: 10%;
+}
+
+.borderdescribe2 h5 {
+    color: brown;
+    font-size: 20px;
+    text-align: left;
+    margin-left: 10%;
+}
+
+.hamburger-menu {
+    display: block;
+    position: relative;
+}
+
+.hamburger {
+    display: none;
+}
+
+.hamburger span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: green;
+    margin: 5px auto;
+    transition: 0.3s;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+@media screen and (max-width: 1200px) {
+
+    .topnav {
+        width: 100%;
+        padding: 15px 30px;
+        box-sizing: border-box;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        border: none;
+        background-color: white;
+        cursor: pointer;
+        padding: 5px;
+        z-index: 1002;
+        border-radius: 5px;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: green;
+        margin: 5px auto;
+        transition: 0.3s;
+    }
+
+    .hamburger.open span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.open span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 75px;
+        right: 20px;
+        width: 220px;
+        padding: 15px;
+        background-color: white;
+        box-sizing: border-box;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        border-radius: 5px;
+        z-index: 1001;
+    }
+
+    .mobile-menu a {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        color: green;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 12px;
+    }
+
+    .mobile-menu a:hover {
+        background-color: mintcream;
+    }
+
+    .baner {
+        height: auto;
+        min-height: 650px;
+        padding-bottom: 40px;
+    }
+
+    h2 {
+        font-size: 3.5rem;
+        margin: 30px;
+    }
+
+    h5 {
+        margin: 30px;
+    }
+
+    .description {
+        flex-wrap: wrap;
+    }
+
+    .buttons {
+        margin-left: 30px;
+    }
+
+    .images {
+        margin-right: 10%;
+    }
+
+    .imagesgroup {
+        margin-right: 0;
+    }
+
+    .Products {
+        flex-wrap: wrap;
+    }
+
+    .description-products {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .imagesgallery {
+        flex-wrap: wrap;
+    }
+
+    .photos {
+        flex-wrap: wrap;
+    }
+
+    .photos img {
+        width: 250px;
+        height: 250px;
+        margin: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+
+    .topnav {
+        padding: 15px 25px;
+    }
+
+    .baner {
+        min-height: auto;
+    }
+
+    h2 {
+        font-size: 3rem;
+        margin: 25px;
+    }
+
+    h5 {
+        font-size: 0.95rem;
+        margin: 25px;
+    }
+
+    .description {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .buttons {
+        margin-left: 25px;
+        margin-top: 10px;
+    }
+
+    .images {
+        width: 100%;
+        margin: 30px 0 0 0;
+        align-items: center;
+    }
+
+    .imagesgroup {
+        flex-direction: row;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .imagesgroup img {
+        width: 130px;
+    }
+
+    .imagesgroup1 img {
+        width: 180px;
+    }
+
+    .Products {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .Products img {
+        width: 180px;
+        margin: 0.5rem;
+    }
+
+    .description-products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .buttonType {
+        justify-content: center;
+    }
+
+    .imagesgallery img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .photos img {
+        width: 220px;
+        height: 220px;
+        margin: 1rem;
+    }
+
+    .containerimages h3 {
+        font-size: 2.5rem;
+    }
+
+    .border {
+        width: 90%;
+        height: auto;
+        padding: 30px 5%;
+    }
+
+    input {
+        width: 70%;
+    }
+
+    .border2 img {
+        position: relative;
+        width: 90%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .borderdescribe2 {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .borderdescribe2 h2,
+    .borderdescribe2 h4,
+    .borderdescribe2 h5 {
+        margin-left: 0;
+    }
+
+    .map {
+        width: 100%;
+        margin: 0;
+    }
+
+    .map iframe {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .topnav {
+        padding: 12px 20px;
+    }
+
+    .Logo img {
+        width: 80px;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+        margin: 20px;
+    }
+
+    h5 {
+        font-size: 0.9rem;
+        margin: 20px;
+    }
+
+    .buttons {
+        margin-left: 20px;
+        flex-wrap: wrap;
+    }
+
+    .shopnow,
+    .Exploreplants {
+        width: 110px;
+        height: 45px;
+    }
+
+    .images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagesgroup {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .imagesgroup img {
+        width: 110px;
+    }
+
+    .imagesgroup1 img {
+        width: 170px;
+    }
+
+    .Products {
+        flex-direction: column;
+    }
+
+    .Products img {
+        width: 200px;
+    }
+
+    .imagesgallery {
+        flex-wrap: wrap;
+    }
+
+    .imagesgallery img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .photos {
+        flex-wrap: wrap;
+    }
+
+    .photos img {
+        width: 200px;
+        height: 200px;
+        margin: 10px;
+    }
+
+    .containerimages h3 {
+        font-size: 2rem;
+        margin-left: 20px;
+    }
+
+    .border {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+    .map iframe {
+        width: 95%;
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .topnav {
+        padding: 10px 15px;
+    }
+
+    .Logo img {
+        width: 70px;
+    }
+
+    .hamburger {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hamburger span {
+        width: 28px;
+    }
+
+    .mobile-menu {
+        top: 70px;
+        right: 15px;
+        width: 200px;
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin: 15px;
+    }
+
+    h5 {
+        font-size: 0.85rem;
+        margin: 15px;
+        line-height: 1.5;
+    }
+
+    .buttons {
+        margin-left: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .shopnow,
+    .Exploreplants {
+        width: 110px;
+        height: 45px;
+    }
+
+    .imagesgroup {
+        gap: 5px;
+    }
+
+    .imagesgroup img {
+        width: 90px;
+    }
+
+    .imagesgroup1 img {
+        width: 145px;
+    }
+
+    .Products img {
+        width: 170px;
+    }
+
+    .imagesgallery img {
+        width: 120px;
+        height: 120px;
+        margin: 5px;
+    }
+
+    .photos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photos img {
+        width: 210px;
+        height: 210px;
+        margin: 10px;
+    }
+
+    .containerimages h3 {
+        font-size: 1.7rem;
+    }
+
+    .border {
+        padding: 20px 10px;
+    }
+
+    input {
+        width: 95%;
+        box-sizing: border-box;
+    }
+
+    .borderdescribe2 {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .borderdescribe2 h2,
+    .borderdescribe2 h4,
+    .borderdescribe2 h5 {
+        font-size: 15px;
+    }
+
+    .map iframe {
+        width: 95%;
+        height: 220px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .topnav {
+        padding: 10px;
+    }
+
+    .Logo img {
+        width: 60px;
+    }
+
+    .hamburger {
+        width: 38px;
+        height: 38px;
+        top: 15px;
+        right: 15px;
+    }
+
+    .hamburger span {
+        width: 26px;
+        height: 3px;
+    }
+
+    .mobile-menu {
+        top: 65px;
+        right: 10px;
+        width: 180px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        margin: 12px;
+    }
+
+    h5 {
+        font-size: 0.75rem;
+        margin: 12px;
+    }
+
+    .imagesgroup img {
+        width: 75px;
+    }
+
+    .imagesgroup1 img {
+        width: 125px;
+    }
+
+    .Products img {
+        width: 145px;
+    }
+
+    .imagesgallery img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .photos img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .containerimages h3 {
+        font-size: 1.5rem;
+    }
+
+    .map iframe {
+        width: 95%;
+        height: 200px;
+    }
+}
+
+@media screen and (min-width: 1201px) {
+
+    .hamburger {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: none !important;
+    }
+
+    nav {
+        display: flex;
+    }
+}
